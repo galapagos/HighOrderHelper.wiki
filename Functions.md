@@ -76,7 +76,7 @@ This function curry the given function and returns it.
 
 This corresponds to a function with up to four arguments.
 
-## uncurry
+### uncurry
 
 ```swift
 uncurry<T, U, V>(_ f: (T) -> (U) -> V) -> (T, U) -> V 
